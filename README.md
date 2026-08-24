@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://noorain.me" target="_blank"><img src="https://img.shields.io/badge/Portfolio-noorain.me-blue?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/noorainraza" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=NoorainRaza23&style=flat-square&color=blue" alt="profile views"/>
 </p>
 
